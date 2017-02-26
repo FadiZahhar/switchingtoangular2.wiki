@@ -9,3 +9,15 @@ to complain about is the fact that the template element doesn't own such attribu
 however, browsers won't have problems processing the markup.
 The semantics behind these brackets is that the value of the attribute surrounded by
 them is an expression, which needs to be evaluated.
+
+
+Angular provides alternative canonical syntax, which allows us to define
+the bindings of the elements without using brackets. For instance, the
+property binding can be expressed using the following code:
+<input [value]="foo">
+It can also be expressed using this:
+<input bind-value="foo">
+Similarly, we can express the event bindings with the following code:
+<button (click)="handle()">Click me</button>
+They can also be expressed using this:
+<button on-click="handle()">Click me</button>
